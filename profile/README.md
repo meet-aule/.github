@@ -3,12 +3,12 @@
 **An open-source AI tutor for children, made in Lima, Peru.**
 
 Aule combines voice tutoring, exercises and a model of what each student knows.
-Families can use the browser tutor today. We are also developing a dedicated
-e-ink device and its firmware; the mobile family app is planned.
+Families use the browser tutor in a closed beta. We are also developing a
+dedicated e-ink device and its firmware.
 
 ## Start here
 
-- **Use Aule:** [open the browser tutor](https://playground.meetaule.com/session/) or [learn about the product](https://meetaule.com).
+- **For families.** [Request beta access](https://meetaule.com) or, if your family has been accepted, [sign in to the browser tutor](https://playground.meetaule.com/session/).
 - **Run your own tutor:** follow the [server setup](https://github.com/meet-aule/aule-sw#running-it-yourself).
 - **Build or contribute to the device:** start with the [hardware guide](https://github.com/meet-aule/aule-hw#readme) and [firmware guide](https://github.com/meet-aule/aule-fw#readme).
 
@@ -19,7 +19,8 @@ e-ink device and its firmware; the mobile family app is planned.
 | [aule-sw](https://github.com/meet-aule/aule-sw) | Voice tutor, browser interface, family and device APIs, learning model and operations | Implemented; active development |
 | [aule-hw](https://github.com/meet-aule/aule-hw) | ESP32-S3 board, e-ink display, audio, microphone mute and printable dock | Hardware prototype |
 | [aule-fw](https://github.com/meet-aule/aule-fw) | Firmware based on [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32), board support and device integration | In development |
-| [aule-app](https://github.com/meet-aule/aule-app) | Mobile family app for device setup, progress and privacy controls | Planned |
+| [aule-app](https://github.com/meet-aule/aule-app) | Native iOS and Android apps for families | In early development. Both open the browser tutor. |
+| [aule-docs](https://github.com/meet-aule/aule-docs) | Architecture, design notes, measurements and research | Published documentation |
 
 Each repository's README describes its setup, implemented features and validation
 limits. Hardware bring-up and full device integration still need validation.
